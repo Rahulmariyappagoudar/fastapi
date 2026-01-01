@@ -1,0 +1,42 @@
+{
+  "P001": {
+    "name": "John Doe",
+    "age": 35,
+    "height": 180,
+    "weight": 85,
+    "bmi": 26.2,
+    "email": "john@example.com"
+  },
+  "P002": {
+    "name": "Jane Smith",
+    "age": 28,
+    "height": 165,
+    "weight": 62,
+    "bmi": 22.8,
+    "email": "jane@example.com"
+  },
+  "P003": {
+    "name": "Robert Johnson",
+    "age": 45,
+    "height": 178,
+    "weight": 92,
+    "bmi": 29.1,
+    "email": "robert@example.com"
+  },
+  "P004": {
+    "name": "Sarah Williams",
+    "age": 32,
+    "height": 172,
+    "weight": 70,
+    "bmi": 23.7,
+    "email": "sarah@example.com"
+  },
+  "P005": {
+    "name": "Michael Brown",
+    "age": 50,
+    "height": 182,
+    "weight": 88,
+    "bmi": 26.5,
+    "email": "michael@example.com"
+  }
+}
